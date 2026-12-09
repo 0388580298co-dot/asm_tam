@@ -39,3 +39,6 @@ Xem [TEST_CASES](docs/TEST_CASES.md), [TEST_REPORT](docs/TEST_REPORT.md), [DATAB
 
 ## Lưu ý nghiệm thu
 Không tuyên bố SQL Server, build, test hoặc triển khai đã thành công nếu chưa chạy trên máy có .NET SDK và SQL Server. Thanh toán không thuộc phạm vi; nghiệp vụ chính là đăng ký khóa học và quản lý ghi danh.
+
+## Hướng dẫn chạy nhanh và tài khoản demo
+Xem hướng dẫn đầy đủ tại [docs/HUONG_DAN_CHAY.md](docs/HUONG_DAN_CHAY.md). Tài khoản demo được tạo qua biến môi trường trước khi chạy; không có mật khẩu admin mặc định ghi cứng trong source.
