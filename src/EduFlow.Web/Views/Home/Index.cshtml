@@ -1,0 +1,4 @@
+@model IReadOnlyList<Course>
+@{ViewData["Title"]="Trang chủ";}
+<section class="hero rounded-4 p-5 mb-5 text-white"><span class="badge bg-warning text-dark mb-3">HỌC TẬP LINH HOẠT</span><h1 class="display-4 fw-bold">Mở rộng kỹ năng.<br/>Làm chủ tương lai.</h1><p class="lead col-lg-7">Khám phá các khóa học thực hành cho hành trình phát triển nghề nghiệp.</p><a class="btn btn-light btn-lg mt-2" href="/Courses">Khám phá khóa học</a></section>
+<h2 class="fw-bold">Khóa học nổi bật</h2><div class="row g-4 mt-1">@foreach(var c in Model){<div class="col-md-6 col-lg-3"><div class="card course-card h-100"><div class="course-art">@c.Category?.Name</div><div class="card-body"><span class="text-primary small">@c.Category?.Name</span><h5 class="mt-2">@c.Title</h5><p class="text-muted small">@c.DurationHours giờ học</p><strong>@c.Price.ToString("N0") ₫</strong><a class="btn btn-outline-primary w-100 mt-3" href="/Courses/Details/@c.Id">Xem chi tiết</a></div></div></div>}</div>
