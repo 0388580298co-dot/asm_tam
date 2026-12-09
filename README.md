@@ -25,12 +25,11 @@ EduFlow quản lý khóa học, danh mục, giảng viên, học viên và đăn
 3. Trong thư mục gốc chạy:
    ```bash
    dotnet restore EduFlow.sln
-   dotnet ef database update --project src/EduFlow.Web
    dotnet run --project src/EduFlow.Web
    ```
 4. Mở URL HTTPS được in ở terminal.
 
-Ứng dụng tự tạo database schema và dữ liệu mẫu khi chạy ở Development. Tài khoản demo được tạo bằng biến môi trường `EDUFLOW_ADMIN_EMAIL`, `EDUFLOW_ADMIN_PASSWORD`, `EDUFLOW_MENTOR_EMAIL`, `EDUFLOW_MENTOR_PASSWORD`, `EDUFLOW_STUDENT_EMAIL`, `EDUFLOW_STUDENT_PASSWORD`. Hãy đặt mật khẩu mạnh trước khi chạy; không có mật khẩu mặc định ghi cứng.
+Ứng dụng tạo schema bằng EF Core EnsureCreated và dữ liệu mẫu khi chạy. Đây là chế độ khởi tạo thuận tiện cho lần chạy đầu; migration lịch sử chưa được sinh trong repository. Khi chuyển sang migration có quản lý phiên bản, hãy tạo InitialCreate bằng EF CLI trên database mới và chuyển startup sang Database.MigrateAsync. Tài khoản demo được tạo bằng biến môi trường `EDUFLOW_ADMIN_EMAIL`, `EDUFLOW_ADMIN_PASSWORD`, `EDUFLOW_MENTOR_EMAIL`, `EDUFLOW_MENTOR_PASSWORD`, `EDUFLOW_STUDENT_EMAIL`, `EDUFLOW_STUDENT_PASSWORD`. Hãy đặt mật khẩu mạnh trước khi chạy; không có mật khẩu mặc định ghi cứng.
 
 ## Kiểm thử
 ```bash
